@@ -128,4 +128,6 @@
 
 ## License
 
-[CC-BY 4.0](LICENSE)
+[MITNC-1.0](LICENSE)
+
+本许可证不取代第三方内容原有的许可证及其署名要求。
